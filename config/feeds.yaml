@@ -1,0 +1,15 @@
+# Fuentes. weight: 1.0 = alta señal. lang: para saber si hay que traducir.
+feeds:
+  - {name: BleepingComputer,   url: "https://www.bleepingcomputer.com/feed/",              weight: 1.0, lang: en, cat: breaking}
+  - {name: TheHackerNews,      url: "https://thehackernews.com/feeds/posts/default",       weight: 0.9, lang: en, cat: breaking}
+  - {name: SecurityWeek,       url: "https://www.securityweek.com/feed/",                  weight: 0.9, lang: en, cat: breaking}
+  - {name: TheRecord,          url: "https://therecord.media/feed",                        weight: 0.9, lang: en, cat: threat}
+  - {name: CISA-Advisories,    url: "https://www.cisa.gov/cybersecurity-advisories/all.xml", weight: 1.0, lang: en, cat: vuln}
+  - {name: SANS-ISC,           url: "https://isc.sans.edu/rssfeed.xml",                    weight: 0.8, lang: en, cat: vuln}
+  - {name: ProjectZero,        url: "https://googleprojectzero.blogspot.com/feeds/posts/default", weight: 0.9, lang: en, cat: research}
+  - {name: TalosIntel,         url: "https://blog.talosintelligence.com/rss/",             weight: 0.8, lang: en, cat: research}
+  - {name: Unit42,             url: "https://unit42.paloaltonetworks.com/feed/",           weight: 0.8, lang: en, cat: research}
+  - {name: KrebsOnSecurity,    url: "https://krebsonsecurity.com/feed/",                   weight: 0.9, lang: en, cat: crime}
+  - {name: HelpNetSecurity,    url: "https://www.helpnetsecurity.com/feed/",               weight: 0.6, lang: en, cat: tools}
+  - {name: Segu-Info,          url: "https://blog.segu-info.com.ar/feeds/posts/default",   weight: 0.7, lang: es, cat: latam}
+  - {name: Hispasec,           url: "https://unaaldia.hispasec.com/feed",                  weight: 0.6, lang: es, cat: latam}
