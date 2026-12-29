@@ -136,7 +136,7 @@ En `state/` se guardan los enlaces ya vistos (`seen.json`), la lista pendiente (
 ## Contribuir
 
 Los *issues* y *pull requests* son bienvenidos: fuentes nuevas, correcciones u otros canales de salida.
-No incluyas credenciales ni el contenido de tu `state/`.
+Lee antes [CONTRIBUTING.md](CONTRIBUTING.md). Para reportar una vulnerabilidad, sigue [SECURITY.md](SECURITY.md).
 
 ## Licencia
 
